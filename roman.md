@@ -4,9 +4,9 @@ Héros : <prénom du héros>, <âge>, <une phrase de présentation>.
 
 Départ : <la situation de départ>.
 
-## Chapitre 1 — <prénom de l'auteur>
+## Chapitre 1 — BAJI
 
-(à écrire)
+z tap s tap jump reset block hit jump tap strafe displace hit select crit 
 
 ## Chapitre 2 — <prénom de l'auteur>
 
