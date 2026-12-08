@@ -26,6 +26,9 @@ Quant à lui, Renaud, comme à son habitude, à été retrouvé ivre mort dans u
 Renaud est ce que l'on appelle un bon vivant, même s'il est actuellement plus mort que vivant. 
 Le pauvre est salement cabossé, et comme dirait l'autre, le Renaud aurait bien besoin d'une bonne vidange.
 
-## Chapitre 6 — <prénom de l'auteur>
+## Chapitre 6 — <Noha > 
+Vroum vroum j'aime quand ca vroum vroum
+bip bip dans la voiture 
+Cri Cri 
 
 (à écrire)
