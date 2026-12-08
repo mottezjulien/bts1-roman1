@@ -18,7 +18,7 @@ SCP-682 must be destroyed as soon as possible. At this time, no means available 
 
 Personnel are forbidden to speak to SCP-682, for fear of provoking a rage-state. All unauthorized personnel attempting to communicate to SCP-682 will be restrained and removed by force.
 
-Due to its frequent attempts at containment breach, difficulty of containment and incapacitation, and high threat of Foundation Exposure, SCP-682 is to be contained in site [REDACTED]. The Foundation will use the best of its resources to maintain all land within fifty (50) kilometers clear of human development.
+Due to its frequent attempts at containment breach, difficulty of containment and incapacitation, and high threat of Foundation Exposure, SCP-682 is to be contained in site redactedd. The Foundation will use the best of its resources to maintain all land within fifty (50) kilometers clear of human development.
 
 
 ## Chapitre 4 — grigory
