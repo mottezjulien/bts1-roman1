@@ -1,6 +1,6 @@
 # Titre provisoire
 
-Héros : <prénom du héros>, <âge>, <une phrase de présentation>.
+Héros : <Prenom>, <âge>, <une phrase de présentation>.
 
 Départ : <la situation de départ>.
 
@@ -8,9 +8,9 @@ Départ : <la situation de départ>.
 
 z tap s tap jump reset block hit jump tap strafe displace hit select crit 
 
-## Chapitre 2 — <prénom de l'auteur>
+## Chapitre 2 — Hugo
 
-(à écrire)
+Théodore est sur un chantier lorsqu'il provoqua un accident sur son lieu de travail ce qui retarda la fin des travaux pour un mois de plus.
 
 ## Chapitre 3 — <prénom de l'auteur>
 
